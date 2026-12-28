@@ -19,6 +19,7 @@ I am currently exploring and applying scientific computing and spatial mapping t
 ---
 
 #### 🌐 Academic & Professional Links
+- **Google Scholar:** [Aris Budiman](https://scholar.google.com/citations?user=Ta2aoXsAAAAJ)
 - **ORCID:** [0000-0001-7556-6672](https://orcid.org/0000-0001-7556-6672)
 - **LinkedIn:** [in/arisbudiman](https://linkedin.com/in/arisbudiman)
 - **Proteksia:** [linkedin.com/company/proteksia](https://linkedin.com/company/proteksia)
