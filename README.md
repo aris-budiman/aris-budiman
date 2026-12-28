@@ -1,24 +1,24 @@
-### Halo, saya Aris Budiman 👋
+### Hello, I am Aris Budiman 👋
 
-Saya adalah seorang **Peneliti Proteksi Tanaman** di **Pusat Penelitian Kopi dan Kakao Indonesia (ICCRI)** dengan latar belakang *Master of Science* di bidang Fitopatologi. Fokus utama riset saya meliputi perlindungan tanaman perkebunan, epidemiologi penyakit tanaman, serta pengendalian hayati.
+I am a **Crop Protection Researcher** at the **Indonesian Coffee and Cocoa Research Institute (ICCRI)** with a Master of Science in Phytopathology. My primary research focuses on plantation crop protection, plant disease epidemiology, and biological control.
 
-Saat ini, saya secara aktif mempelajari dan menerapkan komputasi ilmiah serta pemetaan spasial untuk mendukung penelitian proteksi tanaman yang lebih presisi.
-
----
-
-#### 🔬 Fokus Riset & Minat
-- **Proteksi Tanaman & Fitopatologi:** Pengendalian hama terpadu (PHT) dan pengendalian hayati pada komoditas kopi dan kakao.
-- **Epidemiologi & Pemetaan Spasial:** Eksplorasi pemodelan risiko penyakit tanaman dan kesesuaian lahan berbasis data iklim mikro dan penginderaan jauh.
-- **Edukasi Sains:** Mengelola inisiatif mandiri edukasi dan riset terapan bidang perlindungan tanaman melalui **Proteksia**.
-
-#### 🛠️ Perangkat & Bahasa yang Digunakan
-- **Analisis Data & Statistik:** R (`tidyverse`, `vegan`, `R4PDE`), Python
-- **Geospasial & Penginderaan Jauh:** Google Earth Engine (GEE), QGIS
-- **Publikasi & Dokumentasi:** LaTeX, Markdown
+I am currently exploring and applying scientific computing and spatial mapping to support more precise plant protection research.
 
 ---
 
-#### 🌐 Tautan Akademik & Profesional
+#### 🔬 Research Focus & Interests
+- **Crop Protection & Phytopathology:** Integrated Pest Management (IPM) and biological control in coffee and cocoa commodities.
+- **Epidemiology & Spatial Mapping:** Exploring plant disease risk modeling and land suitability analysis based on microclimate data and remote sensing.
+- **Science Education:** Managing **Proteksia**, an independent initiative dedicated to science-based education, applied research, and online consulting in plant protection.
+
+#### 🛠️ Tools & Languages
+- **Data Analysis & Statistics:** R (`tidyverse`, `vegan`, `R4PDE`), Python
+- **Geospatial & Remote Sensing:** Google Earth Engine (GEE), QGIS
+- **Publishing & Documentation:** LaTeX, Markdown
+
+---
+
+#### 🌐 Academic & Professional Links
 - **ORCID:** [0000-0001-7556-6672](https://orcid.org/0000-0001-7556-6672)
 - **LinkedIn:** [in/arisbudiman](https://linkedin.com/in/arisbudiman)
 - **Proteksia:** [linkedin.com/company/proteksia](https://linkedin.com/company/proteksia)
